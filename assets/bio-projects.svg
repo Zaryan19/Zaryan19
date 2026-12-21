@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">Zaryan's featured projects</title><desc id="d">Featured projects: CetakWoi, Dynamic Island Music, CampusIntern and NotesWeb.</desc>
+<style>text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="560" rx="28" fill="#5B2EE5"/>
+<g fill="white" opacity=".35"><rect x="52" y="40" width="160" height="8" rx="4"/><rect x="228" y="40" width="160" height="8" rx="4"/><rect x="404" y="40" width="160" height="8" rx="4"/><rect x="580" y="40" width="160" height="8" rx="4"/><rect x="756" y="40" width="160" height="8" rx="4"/><rect x="932" y="40" width="216" height="8" rx="4"/></g>
+<rect x="52" y="40" width="160" height="8" rx="4" fill="#BFFF3C"/><rect x="228" y="40" width="160" height="8" rx="4" fill="#BFFF3C"/><rect x="404" y="40" width="160" height="8" rx="4" fill="#BFFF3C"/>
+<text x="56" y="112" fill="white" font-size="16" font-weight="850" letter-spacing="3" class="mono">FEATURED PROJECTS</text>
+<g fill="white">
+<text x="56" y="178" fill="#BFFF3C" font-size="34" font-weight="950">1</text><text x="112" y="176" font-size="30" font-weight="850">CetakWoi</text><text x="112" y="206" fill="#D9CCFF" font-size="17">Printing company profile · React</text>
+<text x="56" y="262" fill="#BFFF3C" font-size="34" font-weight="950">2</text><text x="112" y="260" font-size="30" font-weight="850">Dynamic Island</text><text x="112" y="290" fill="#D9CCFF" font-size="17">Windows music interface · C#</text>
+<text x="56" y="346" fill="#BFFF3C" font-size="34" font-weight="950">3</text><text x="112" y="344" font-size="30" font-weight="850">CampusIntern</text><text x="112" y="374" fill="#D9CCFF" font-size="17">Internship platform · PHP</text>
+<text x="56" y="430" fill="#BFFF3C" font-size="34" font-weight="950">4</text><text x="112" y="428" font-size="30" font-weight="850">NotesWeb</text><text x="112" y="458" fill="#D9CCFF" font-size="17">Notes app with API · PHP</text>
+</g>
+<line x1="640" y1="92" x2="640" y2="500" stroke="white" stroke-opacity=".25" stroke-width="2"/>
+<text x="696" y="112" fill="white" font-size="16" font-weight="850" letter-spacing="3" class="mono">WHAT I CARE ABOUT</text>
+<g fill="white">
+<text x="696" y="184" font-size="34" font-weight="900">Clear flows</text><text x="696" y="216" fill="#D9CCFF" font-size="18">Users should not have to guess.</text>
+<text x="696" y="282" font-size="34" font-weight="900">Friendly interfaces</text><text x="696" y="314" fill="#D9CCFF" font-size="18">Good design feels effortless.</text>
+<text x="696" y="380" font-size="34" font-weight="900">Useful features</text><text x="696" y="412" fill="#D9CCFF" font-size="18">Build what people actually need.</text>
+</g>
+<rect x="696" y="448" width="250" height="52" rx="26" fill="#BFFF3C"/>
+<text x="821" y="482" text-anchor="middle" fill="#111" font-size="18" font-weight="900">LET'S CONNECT →</text>
+<text x="696" y="532" fill="#D9CCFF" font-size="15" class="mono">github.com/Zaryan19</text>
+</svg>

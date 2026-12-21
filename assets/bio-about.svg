@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d">
+<title id="t">About Zaryan and his tech stack</title><desc id="d">Informatics Management student at UNESA focused on Laravel, React, TypeScript and UI/UX.</desc>
+<style>text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.spark{animation:spark 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes spark{0%,100%{transform:scale(.8);opacity:.55}50%{transform:scale(1.15);opacity:1}}</style>
+<rect width="1200" height="680" rx="28" fill="#0A0A0A"/>
+<rect x="52" y="44" width="352" height="210" rx="24" fill="#C4B5FD"/>
+<text x="86" y="94" font-size="15" font-weight="850" letter-spacing="3" class="mono">STUDYING</text>
+<text x="84" y="158" font-size="52" font-weight="950" letter-spacing="-2">UNESA</text>
+<text x="88" y="198" font-size="19" font-weight="650">D4 Informatics Management</text>
+<text x="88" y="226" font-size="17">Faculty of Vocational Studies</text>
+<rect x="424" y="44" width="352" height="210" rx="24" fill="#F96D3B"/>
+<text x="458" y="94" fill="white" font-size="15" font-weight="850" letter-spacing="3" class="mono">I WORK ON</text>
+<text x="456" y="158" fill="white" font-size="48" font-weight="950" letter-spacing="-2">Web apps</text>
+<text x="460" y="198" fill="white" font-size="19" font-weight="650">Interfaces, APIs &amp; databases</text>
+<text x="460" y="226" fill="white" font-size="17">with clear user flows</text>
+<rect x="796" y="44" width="352" height="210" rx="24" fill="#3D5AFE"/>
+<text x="830" y="94" fill="white" font-size="15" font-weight="850" letter-spacing="3" class="mono">BASED IN</text>
+<text x="828" y="158" fill="white" font-size="52" font-weight="950" letter-spacing="-2">Surabaya</text>
+<text x="832" y="198" fill="white" font-size="19" font-weight="650">Indonesia</text>
+<text x="832" y="226" fill="white" font-size="17">Open to collaboration</text>
+<!-- stack -->
+<rect x="52" y="278" width="1096" height="218" rx="24" fill="#151515"/>
+<text x="88" y="330" fill="#BFFF3C" font-size="15" font-weight="850" letter-spacing="3" class="mono">TECH I USE</text>
+<text x="86" y="398" fill="white" font-size="52" font-weight="950" letter-spacing="-2">Laravel · React · TypeScript</text>
+<clipPath id="seg"><rect x="88" y="426" width="1024" height="26" rx="13"/></clipPath>
+<g clip-path="url(#seg)"><rect x="88" y="426" width="300" height="26" fill="#BFFF3C"/><rect x="388" y="426" width="260" height="26" fill="#F9A8D4"/><rect x="648" y="426" width="190" height="26" fill="#C4B5FD"/><rect x="838" y="426" width="150" height="26" fill="#F96D3B"/><rect x="988" y="426" width="124" height="26" fill="#35D0BA"/></g>
+<text x="88" y="482" fill="#D6D6D6" font-size="17" class="mono">PHP · JavaScript · Tailwind CSS · MySQL · PostgreSQL · Flutter · Figma</text>
+<!-- learning -->
+<rect x="52" y="520" width="1096" height="116" rx="58" fill="none" stroke="#BFFF3C" stroke-width="3"/>
+<text x="96" y="566" fill="#BFFF3C" font-size="14" font-weight="850" letter-spacing="3" class="mono">CURRENTLY LEARNING</text>
+<text x="96" y="608" fill="white" font-size="32" font-weight="900">Better UI, cleaner code</text>
+<text x="520" y="608" fill="#BDBDBD" font-size="19">React structure · REST APIs · interaction design</text>
+<path class="spark" d="M1082 560l6 19 19 6-19 6-6 19-6-19-19-6 19-6z" fill="#FFC857"/>
+</svg>
