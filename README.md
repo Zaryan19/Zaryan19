@@ -26,13 +26,13 @@ Aku mahasiswa **D4 Manajemen Informatika, Fakultas Vokasi, Universitas Negeri Su
 
 Buatku, website yang bagus bukan cuma yang terlihat keren. Alurnya harus jelas, tampilannya enak dilihat, dan fiturnya benar-benar membantu orang yang memakainya.
 
-- 🎓 Sedang menempuh studi Manajemen Informatika di UNESA
-- 💻 Fokus pada pengembangan web full-stack dan UI/UX
-- 🌱 Sedang memperdalam React, TypeScript, Laravel, dan desain antarmuka
-- 🤝 Terbuka untuk kesempatan magang dan kolaborasi proyek
-- 📍 Berbasis di Surabaya, Indonesia
+-  Sedang menempuh studi Manajemen Informatika di UNESA
+-  Fokus pada pengembangan web full-stack dan UI/UX
+-  Sedang memperdalam React, TypeScript, Laravel, dan desain antarmuka
+-  Terbuka untuk kesempatan magang dan kolaborasi proyek
+-  Berbasis di Surabaya, Indonesia
 
-## 🧰 Tech yang aku pakai
+##  Tech yang aku pakai
 
 <div align="center">
 
@@ -49,7 +49,7 @@ Buatku, website yang bagus bukan cuma yang terlihat keren. Alurnya harus jelas, 
 | Design | Figma, UI/UX, responsive layout |
 | Workflow | Git, GitHub |
 
-## 🚀 Proyek pilihan
+##  Proyek pilihan
 
 <table>
   <tr>
@@ -82,7 +82,7 @@ Buatku, website yang bagus bukan cuma yang terlihat keren. Alurnya harus jelas, 
   </tr>
 </table>
 
-## 📈 GitHub activity
+##  GitHub activity
 
 <div align="center">
 
@@ -95,14 +95,14 @@ Buatku, website yang bagus bukan cuma yang terlihat keren. Alurnya harus jelas, 
 
 </div>
 
-## 🌟 Sedang aku pelajari
+##  Sedang aku pelajari
 
 - Membuat antarmuka yang lebih hidup dengan animasi yang tetap terasa ringan
 - Menyusun struktur frontend React dan TypeScript yang rapi
 - Menghubungkan frontend, REST API, dan database dengan alur yang jelas
 - Merancang pengalaman pengguna sebelum masuk ke proses coding
 
-## 📫 Yuk terhubung
+##  Yuk terhubung
 
 <div align="center">
 
