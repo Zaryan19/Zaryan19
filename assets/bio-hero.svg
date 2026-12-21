@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="t d">
+<title id="t">Zaryan Nugraha Islah, full-stack web developer</title><desc id="d">Wrapped-style GitHub profile hero introducing Zaryan, a full-stack web developer from Surabaya open to internships.</desc>
+<style>text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.blink{animation:blink 1s steps(1) infinite}.spark{animation:spark 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.tail{animation:tail 3s ease-in-out infinite;transform-origin:1088px 318px}@keyframes blink{0%,48%{opacity:1}50%,100%{opacity:0}}@keyframes spark{0%,100%{transform:scale(.75) rotate(0deg);opacity:.55}50%{transform:scale(1.15) rotate(20deg);opacity:1}}@keyframes tail{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(8deg)}}</style>
+<rect width="1200" height="640" rx="28" fill="#0A0A0A"/>
+<circle cx="1090" cy="78" r="92" fill="#BFFF3C"/>
+<rect x="930" y="18" width="104" height="104" rx="24" fill="#3D5AFE" transform="rotate(14 982 70)"/>
+<path d="M1018 176a62 62 0 0 1 124 0z" fill="#F9A8D4"/>
+<path class="spark" d="M866 58l7 22 22 7-22 7-7 22-7-22-22-7 22-7z" fill="#FFC857"/>
+<path class="spark" d="M770 150l5 16 16 5-16 5-5 16-5-16-16-5 16-5z" fill="#BFFF3C"/>
+<text x="56" y="72" fill="#BFFF3C" font-size="17" font-weight="800" letter-spacing="4" class="mono">HELLO WORLD · @ZARYAN19</text>
+<text x="52" y="158" fill="white" font-size="82" font-weight="900" letter-spacing="-3">Hi, I'm <tspan fill="#BFFF3C">Zaryan</tspan></text>
+<text x="52" y="240" fill="white" font-size="64" font-weight="900" letter-spacing="-2">I build for the web<tspan class="blink" fill="#BFFF3C">_</tspan></text>
+<text x="56" y="288" fill="#BDBDBD" font-size="22">Full-stack web developer · Surabaya, Indonesia</text>
+<text x="56" y="324" fill="#8AB4FF" font-size="18" font-weight="700">Projects&#160;&#160;·&#160;&#160;Instagram&#160;&#160;·&#160;&#160;Repositories</text>
+<!-- focus card -->
+<rect x="52" y="360" width="720" height="228" rx="24" fill="#BFFF3C"/>
+<text x="88" y="410" fill="#111" font-size="16" font-weight="850" letter-spacing="3" class="mono">MY FOCUS</text>
+<text x="84" y="482" fill="#111" font-size="54" font-weight="950" letter-spacing="-2">Clean UI.</text>
+<text x="84" y="544" fill="#111" font-size="54" font-weight="950" letter-spacing="-2">Useful features.</text>
+<text x="548" y="540" fill="#263300" font-size="19" font-weight="650">Interface to API,</text>
+<text x="548" y="568" fill="#263300" font-size="19" font-weight="650">one clear flow.</text>
+<!-- status card -->
+<rect x="796" y="360" width="352" height="228" rx="24" fill="#F9A8D4"/>
+<text x="832" y="410" fill="#111" font-size="16" font-weight="850" letter-spacing="3" class="mono">CURRENTLY</text>
+<text x="828" y="486" fill="#111" font-size="48" font-weight="950" letter-spacing="-1.5">Open to</text>
+<text x="828" y="542" fill="#111" font-size="48" font-weight="950" letter-spacing="-1.5">internship</text>
+<text x="832" y="576" fill="#4A1630" font-size="16" font-weight="750" class="mono">LET'S BUILD SOMETHING</text>
+<!-- tiny cat signature -->
+<g><g class="tail"><path d="M1088 318 C1118 312 1132 288 1124 264" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/></g><path d="M1048 326 C1046 298 1058 282 1078 282 C1098 282 1110 298 1108 326Z" fill="#111"/><path d="M1052 274 L1044 248 L1070 262Z" fill="#111"/><path d="M1086 262 L1112 248 L1104 274Z" fill="#111"/><circle cx="1078" cy="276" r="30" fill="#111"/><circle cx="1067" cy="276" r="3.5" fill="#BFFF3C"/><circle cx="1089" cy="276" r="3.5" fill="#BFFF3C"/><path d="M1072 288 q6 5 12 0" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/></g>
+</svg>
