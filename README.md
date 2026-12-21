@@ -107,7 +107,7 @@ Buatku, website yang bagus bukan cuma yang terlihat keren. Alurnya harus jelas, 
 <div align="center">
 
 <a href="https://github.com/Zaryan19"><img src="https://img.shields.io/badge/GitHub-Zaryan19-12355B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Zaryan19" /></a>
-<a href="https://www.instagram.com/jroooookoboy/"><img src="https://img.shields.io/badge/Instagram-jroooookoboy-FF6B6B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram jroooookoboy" /></a>
+<a href="https://www.instagram.com/zaryanugraha/"><img src="https://img.shields.io/badge/Instagram-zaryanugraha-FF6B6B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram zaryanugraha" /></a>
 
 <br /><br />
 
